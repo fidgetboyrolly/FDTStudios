@@ -3,7 +3,7 @@
     height: auto;
         }
 body {
-    background: linear-gradient(-45deg, rgba(35, 156, 186, 1) 100%, rgba(0, 131, 161, 1) 0%) no-repeat;
+    background: linear-gradient(-45deg, rgb(0, 72, 150) 0%, rgba(35, 156, 186, 1) 100%) no-repeat;
     font-family: 'Brush Script MT', cursive;
     color: #9bf2c4;
     font-size: 20px;
